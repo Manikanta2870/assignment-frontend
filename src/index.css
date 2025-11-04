@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App global styles */
+body {
+  background: linear-gradient(135deg, #f0f4ff 0%, #ffffff 100%);
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* small utility tweak */
+button { transition: all .25s ease; }
